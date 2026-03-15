@@ -6,30 +6,46 @@
     <link rel="stylesheet" href="./style.css" />
     <title>A Survey Form</title>
   </head>
-  <body >
+  <body>
     <main>
       <h1>Pharmacy Survey Form</h1>
       <p>Thank you for helping us to improve Our Pharmacy Service</p>
     </main>
-    <div class="container" >
-        <form>
-            <label> Name </label>
-            <input type="text"placeholder ="Enter you Name"required>
-            <label> Email </label>
-            <input type="text"placeholder = "Enter you Email"required>
-            <label> Age (Optional)</label>
-            <input type="number"placeholder = "Age"min = "18" max="100">
-            <label>How satisfied are you with our services?</label>
-            <select>
-                <option>Select an option</option>
-                <option >Select satisfaction</option>
-                 <option>Very satisfied</option>
-                  <option>satisfied</option>
-                   <option>Neutral</option>
-                    <option>Dissatisfied</option>
+    <div class="container">
+      <form>
+        <label> Name </label>
+        <input type="text" placeholder="Enter you Name" required />
+        <label> Email </label>
+        <input type="text" placeholder="Enter you Email" required />
+        <label> Age (Optional)</label>
+        <input type="number" placeholder="Age" min="18" max="100" />
+        <label>How satisfied are you with our services?</label>
+        <select>
+          <option>Select an option</option>
+          <option>Select satisfaction</option>
+          <option>Very satisfied</option>
+          <option>satisfied</option>
+          <option>Neutral</option>
+          <option>Dissatisfied</option>
         </select>
-        </form>
+        <label>Would you recommend our pharmacy?</label>
+        <div id="radio-container">
+            <div>
+                <input type="radio" name="recommend" />
+                <label>Definitely</label>
+            </div>
+            <div>
+                <input type="radio" name="recommend" />
+                <label>Maybe</label>
+            </div>
+          <div>
+            <input type="radio" name="recommend" />
+            <label>Not Sure</label>
+          </div>
+        </div>
+        <label>What services would you like?</label>
         
+      </form>
     </div>
   </body>
 </html>

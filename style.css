@@ -40,3 +40,13 @@ input{
     border-radius: 5px;
     padding: 9px;
 }
+select{
+     border-radius: 5px;
+    padding: 9px;
+}
+#radio-container{
+    display: flex;
+    align-items: start;
+    justify-content: left;
+    flex-direction: column;
+}
