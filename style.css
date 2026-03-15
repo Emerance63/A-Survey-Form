@@ -14,45 +14,48 @@ body {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-
 }
-.container{
-    background-color: rgba(121, 35, 201, 0.985);
-    box-shadow: 10px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: row;
+.container {
+  background-color: rgba(121, 35, 201, 0.985);
+  box-shadow: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
 }
-form{
-    display: flex;
-    flex-direction: column;
-    width: 50vw;
-    padding: 20px;
-    margin: 5px;
-    
+form {
+  display: flex;
+  flex-direction: column;
+  width: 50vw;
+  padding: 20px;
+  margin: 5px;
 }
 
-label{
-    padding: 8px;
+label {
+  padding: 8px;
 }
-input{
-    border-radius: 5px;
-    padding: 9px;
+input {
+  border-radius: 5px;
+  padding: 9px;
 }
-select{
-     border-radius: 5px;
-    padding: 9px;
+select {
+  border-radius: 5px;
+  padding: 9px;
 }
-#radio-container{
-    display: flex;
-    align-items: start;
-    justify-content: left;
-    flex-direction: column;
+#radio-container {
+  display: flex;
+  align-items: start;
+  justify-content: left;
+  flex-direction: column;
 }
-.checkbox-container{
-    display: flex;
-    align-items: start;
-    justify-content: left;
-    flex-direction: column; 
+.checkbox-container {
+  display: flex;
+  align-items: start;
+  justify-content: left;
+  flex-direction: column;
+}
+textarea {
+  width: 100%;
+  height: 20vh;
+  resize: none;
 }
